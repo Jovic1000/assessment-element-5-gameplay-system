@@ -5,10 +5,15 @@ public:
 
 	int GetHealth();
 	int GetMaxHealth();
-	void AdjustHealth();
+	virtual void AdjustHealth(int damage);
+	
 
 
-	Health();
+	Health(int maxHealth);
+
+protected:
+	int m_health;
+	int m_maxHealth;
 
 private:
 

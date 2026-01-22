@@ -7,12 +7,17 @@ class Entity : public Health, public Damage
 {
 public:
 
-	Entity();
-	virtual bool Attack(Entity target);
+	
+	virtual void Attack(Entity target);
 	virtual int TakeDamage(int damage);
-	virtual bool IsDead();
+	bool IsDead();
 	virtual std::string GetType();
+	
 
+    Entity(int health, int damage, std::string type);
+
+protected:
+	std::string m_type;
 
 private:
 

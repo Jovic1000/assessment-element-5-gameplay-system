@@ -1,0 +1,7 @@
+﻿  BaseState.cpp
+  CombatState.cpp
+  main.cpp
+C:\Temp\assessment-element-5-gameplay-system\assessment element 5 gameplay system\main.cpp(13,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Generating Code...
+  LINK : C:\Temp\assessment-element-5-gameplay-system\assessment element 5 gameplay system\x64\Debug\assessment element 5 gameplay system.exe not found or not built by the last incremental link; performing full link
+  assessment element 5 gameplay system.vcxproj -> C:\Temp\assessment-element-5-gameplay-system\assessment element 5 gameplay system\x64\Debug\assessment element 5 gameplay system.exe

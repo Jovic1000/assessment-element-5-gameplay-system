@@ -4,10 +4,14 @@ class Damage
 public:
 
 	int GetAttack();
-	void SetAttackModifier(float modifier);
-	float GetAttackModifier();
+	
 
-	Damage();
+	Damage(int damage);
+
+protected:
+	int m_attack;
+	
+
 private:
 
 };
