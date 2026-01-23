@@ -14,3 +14,7 @@ void VictoryState::Update(char input)
 		m_game->SetState(START);
 	}
 }
+
+VictoryState::VictoryState() : BaseState(m_game)
+{
+}

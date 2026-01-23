@@ -17,12 +17,12 @@ void Game::Initialise()
 
 void Game::SetState(GameState state)
 {
-	if (m_currentState != nullptr)
+	if (m_currentState)
 	{
 		m_currentState->StateEnd();
-		m_currentState = m_states[state];
-		m_currentState->StateStart();
 	}
+	m_currentState = m_states[state];
+	m_currentState->StateStart();
 }
 
 void Game::Update()
@@ -31,27 +31,36 @@ void Game::Update()
 	if (m_currentState == m_states[START])
 	{
 		StartState game;
+		*m_currentState = game;
 		game.Render();
 	}
-	else if (m_currentState == m_states[START])
+	else if (m_currentState == m_states[GAMEOVER])
 	{
 		GameOverState game;
+		*m_currentState = game;
 		game.Render();
 	}
-	else if (m_currentState == m_states[START])
+	else if (m_currentState == m_states[COMBAT])
 	{
 		CombatState game(m_player);
+		*m_currentState = game;
 		game.Render();
 	}
-	else if (m_currentState == m_states[START])
+	else if (m_currentState == m_states[VICTORY])
 	{
 		VictoryState game;
+		*m_currentState = game;
 		game.Render();
 	}
 	else
 	{
 		std::cout << "GAME STATE ERROR";
 	}
+
+}
+
+void Game::Render()
+{
 
 }
 
@@ -71,7 +80,7 @@ Game::~Game()
 	}
 	if (m_states == nullptr)
 	{
-		delete m_states;
+		delete[] m_states;
 	}
 
 

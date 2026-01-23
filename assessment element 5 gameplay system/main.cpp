@@ -15,13 +15,13 @@ int main()
 
 	Game game;
 	game.Initialise();
-	game.Render();
+
 
 	bool isGameOver = false;
 	while(!isGameOver)
 	{
+		
 		game.Update();
-		game.Render();
 	}
 
 	return 0;

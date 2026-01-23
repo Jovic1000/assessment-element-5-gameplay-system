@@ -14,3 +14,7 @@ void GameOverState::Update(char input)
 		m_game->SetState(START);
 	}
 }
+
+GameOverState::GameOverState() : BaseState(m_game)
+{
+}
