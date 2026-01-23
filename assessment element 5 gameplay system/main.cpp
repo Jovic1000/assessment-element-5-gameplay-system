@@ -5,6 +5,7 @@
 #include "Mine.h"
 #include "BaseState.h"
 #include "CombatState.h"
+#include "Game.h"
 
 void practice();
 
@@ -12,24 +13,15 @@ int main()
 {
 	srand(time(NULL));
 
-	Player* player = new Player;
-	BaseState* game = new CombatState(player);
+	Game game;
+	game.Initialise();
+	game.Render();
 
-	game->StateStart();
-	game->Update('T');
-
-	while (!player->IsDead())
+	bool isGameOver = false;
+	while(!isGameOver)
 	{
-
-		if (_kbhit())
-		{
-			int input = _getch();
-
-			if (input)
-			{
-				game->Update(input);
-			}
-		}
+		game.Update();
+		game.Render();
 	}
 
 	return 0;

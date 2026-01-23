@@ -7,9 +7,9 @@ class CombatState : public BaseState
 public:
 
 	void StateStart() override;
-	void StateEnd();
+	void StateEnd() override;
 	void Update(char input) override;
-	void Render();
+	void Render() override;
 
 
 	CombatState(Entity* player);

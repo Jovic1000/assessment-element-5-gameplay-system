@@ -1,7 +1,14 @@
-﻿  BaseState.cpp
-  CombatState.cpp
+﻿  CombatState.cpp
+E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\CombatState.cpp(86,3): error C2065: 'm_game': undeclared identifier
+E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\CombatState.cpp(90,3): error C2065: 'm_game': undeclared identifier
+  Game.cpp
+E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\Game.cpp(12,36): error C2440: '=': cannot convert from 'CombatState *' to 'BaseState *'
+      E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\Game.cpp(12,36):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+  
+E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\Game.cpp(75,3): warning C4156: deletion of an array expression without using the array form of 'delete'; array form substituted
+E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\Game.cpp(75,3): warning C4154: deletion of an array expression; conversion to pointer supplied
   main.cpp
-C:\Temp\assessment-element-5-gameplay-system\assessment element 5 gameplay system\main.cpp(13,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\main.cpp(14,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  VictoryState.cpp
   Generating Code...
-  LINK : C:\Temp\assessment-element-5-gameplay-system\assessment element 5 gameplay system\x64\Debug\assessment element 5 gameplay system.exe not found or not built by the last incremental link; performing full link
-  assessment element 5 gameplay system.vcxproj -> C:\Temp\assessment-element-5-gameplay-system\assessment element 5 gameplay system\x64\Debug\assessment element 5 gameplay system.exe

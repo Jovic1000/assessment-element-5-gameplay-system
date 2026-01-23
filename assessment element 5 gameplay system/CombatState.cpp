@@ -4,6 +4,7 @@
 #include "Entity.h"
 #include "Mine.h"
 #include <iostream>
+#include "Game.h"
 
 
 void CombatState::StateStart()
@@ -79,8 +80,16 @@ void CombatState::Update(char input)
 			<< m_opponent->GetType() << "Inflicts " << m_opponent->GetAttack() << " Damage!\n";
 	}
 
-	m_player->IsDead();
-	m_opponent->IsDead();
+	if (m_player->IsDead())
+	{
+		m_player->AdjustHealth(-100);
+		m_game->SetState(GAMEOVER);
+	}
+	if (m_opponent->IsDead())
+	{
+		m_game->SetState(VICTORY);
+	}
+	
 
 }
 

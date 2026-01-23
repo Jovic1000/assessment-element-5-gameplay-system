@@ -1,18 +1,24 @@
 #pragma once
+#include "Game.h"
 
 class BaseState
 {
 public:
 
 	virtual void StateStart();
-	void StateEnd();
+	virtual void StateEnd();
 	virtual void Update(char input);
-	void Render();
+	virtual void Render();
 
-	BaseState();
+	BaseState(Game* game);
+
+
 protected:
-	
+
+	Game* m_game;
 
 private:
+
+
 };
 
