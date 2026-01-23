@@ -1,7 +1,7 @@
 #pragma once
 #include "Player.h"
 
-class BaseState;
+class Game;
 enum GameState
 {
 	START = 0,

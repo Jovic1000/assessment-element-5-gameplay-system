@@ -17,6 +17,11 @@ void BaseState::StateEnd()
 	
 }
 
+void BaseState::Render()
+{
+
+}
+
 BaseState::BaseState(Game* game)
 {
 	m_game = game;

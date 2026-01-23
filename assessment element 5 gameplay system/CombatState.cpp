@@ -104,7 +104,7 @@ void CombatState::Render()
 	std::cout << "-----------------------------------------\n";
 }
 
-CombatState::CombatState(Entity* player) : m_player(player)
+CombatState::CombatState(Entity* player) : BaseState(m_game), m_player(player)
 {
 }
 

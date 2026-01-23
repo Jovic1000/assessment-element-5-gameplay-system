@@ -4,7 +4,6 @@
 #include "GameOverState.h"
 #include "CombatState.h"
 #include "StartState.h"
-#include "BaseState.h"
 
 void Game::Initialise()
 {
