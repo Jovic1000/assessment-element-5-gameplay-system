@@ -1,3 +1,4 @@
-﻿  Game.cpp
-E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\Game.cpp(83,3): warning C4154: deletion of an array expression; conversion to pointer supplied
+﻿  CombatState.cpp
+  Player.cpp
+  Generating Code...
   assessment element 5 gameplay system.vcxproj -> E:\GitHub Clone Repository\assessment-element-5-gameplay-system\assessment element 5 gameplay system\x64\Debug\assessment element 5 gameplay system.exe

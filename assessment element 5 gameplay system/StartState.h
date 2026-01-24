@@ -10,7 +10,7 @@ public:
 	void Update(char input) override;
 
 
-	StartState();
+	StartState(Game* game);
 
 private:
 

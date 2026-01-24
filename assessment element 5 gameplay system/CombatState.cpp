@@ -46,10 +46,6 @@ void CombatState::StateEnd()
 
 void CombatState::Update(char input)
 {
-	
-	system("cls");
-	Render();
-	
 
 	if ('F' == toupper(input))
 	{
@@ -59,8 +55,6 @@ void CombatState::Update(char input)
 		std::cout << "RESULT:\nYou Swing Your Mighty Sword And Strike The Opponent, But You Leave Them A Opening For A Counter Attack.\nThe " 
 		<< m_opponent->GetType() << "Takes " << m_player->GetAttack() << " Damage And The\n"
 		<< m_player->GetType() << "Takes " << m_opponent->GetAttack() << " Damage!\n";
-
-		system("pause");
 	}
 
 	else if ('B' == toupper(input))
@@ -68,7 +62,6 @@ void CombatState::Update(char input)
 		m_player->TakeDamage(m_opponent->GetAttack() / 2);
 
 		std::cout << "RESULT:\nYou Raise Your Sword To Block Your Foe, You Block There Attack But You Still Feel The Recoil From The Impact, The " << m_player->GetType() << "Takes " << m_opponent->GetAttack() << " Damage!\n";
-		system("pause");
 	}
 
 	else if ('H' == toupper(input))
@@ -82,15 +75,15 @@ void CombatState::Update(char input)
 
 	if (m_player->IsDead())
 	{
-		m_player->AdjustHealth(-100);
+		m_player->AdjustHealth(999);
 		m_game->SetState(GAMEOVER);
 	}
-	if (m_opponent->IsDead())
+	else if (m_opponent->IsDead())
 	{
 		m_game->SetState(VICTORY);
 	}
 	
-
+	system("pause");
 }
 
 void CombatState::Render()
@@ -104,7 +97,7 @@ void CombatState::Render()
 	std::cout << "-----------------------------------------\n";
 }
 
-CombatState::CombatState(Entity* player) : BaseState(m_game), m_player(player), m_opponent()
+CombatState::CombatState(Entity* player, Game* game) : BaseState(game), m_player(player)
 {
 }
 

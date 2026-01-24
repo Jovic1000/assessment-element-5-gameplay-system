@@ -8,7 +8,7 @@ public:
 	void Render() override;
 	void Update(char input) override;
 
-	GameOverState();
+	GameOverState(Game* game);
 
 
 

@@ -9,7 +9,7 @@ public:
 	void Render() override;
 	void Update(char input) override;
 
-	VictoryState();
+	VictoryState(Game* game);
 private:
 
 };

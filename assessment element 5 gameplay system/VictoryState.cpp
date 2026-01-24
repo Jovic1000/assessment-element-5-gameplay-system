@@ -9,12 +9,13 @@ void VictoryState::Render()
 
 void VictoryState::Update(char input)
 {
+
 	if (toupper(input) == 'R')
 	{
 		m_game->SetState(START);
 	}
 }
 
-VictoryState::VictoryState() : BaseState(m_game)
+VictoryState::VictoryState(Game* game) : BaseState(game)
 {
 }

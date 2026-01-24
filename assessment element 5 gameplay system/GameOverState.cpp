@@ -9,12 +9,13 @@ void GameOverState::Render()
 
 void GameOverState::Update(char input)
 {
+
 	if (toupper(input) == 'R')
 	{
 		m_game->SetState(START);
 	}
 }
 
-GameOverState::GameOverState() : BaseState(m_game)
+GameOverState::GameOverState(Game* game) : BaseState(game)
 {
 }

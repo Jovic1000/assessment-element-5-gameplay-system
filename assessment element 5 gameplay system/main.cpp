@@ -14,15 +14,15 @@ int main()
 	srand(time(NULL));
 
 	Game game;
-	game.Initialise();
-
+	game.Initialise(&game);
 
 	bool isGameOver = false;
 	while(!isGameOver)
 	{
-		
+		system("cls");
 		game.Update();
-	}
+	};
+	
 
 	return 0;
 }

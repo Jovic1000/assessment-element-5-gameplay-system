@@ -3,44 +3,60 @@
   "WorkspaceRootPath": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:StartState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\CombatState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:CombatState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\CombatState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:CombatState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\BaseState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:BaseState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\GameOverState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:GameOverState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\GameOverState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:GameOverState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:VictoryState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:StartState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\BaseState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:BaseState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:VictoryState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\BaseState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:BaseState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:StartState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E648F358-3167-46BF-8AD6-8066929F257B}|assessment element 5 gameplay system.vcxproj|solutionrelative:VictoryState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,43 +66,138 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CombatState.cpp",
-              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\CombatState.cpp",
-              "RelativeDocumentMoniker": "CombatState.cpp",
-              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\CombatState.cpp",
-              "RelativeToolTip": "CombatState.cpp",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAIwGoAAAA3AAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Player.cpp",
+              "RelativeDocumentMoniker": "Player.cpp",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Player.cpp",
+              "RelativeToolTip": "Player.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-01-23T19:43:13.177Z",
+              "WhenOpened": "2026-01-24T03:16:41.73Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "StartState.cpp",
-              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.cpp",
-              "RelativeDocumentMoniker": "StartState.cpp",
-              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.cpp",
-              "RelativeToolTip": "StartState.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-01-23T18:57:08.549Z",
+              "DocumentIndex": 13,
+              "Title": "VictoryState.h",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.h",
+              "RelativeDocumentMoniker": "VictoryState.h",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.h",
+              "RelativeToolTip": "VictoryState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-24T01:45:08.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameOverState.h",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\GameOverState.h",
+              "RelativeDocumentMoniker": "GameOverState.h",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\GameOverState.h",
+              "RelativeToolTip": "GameOverState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-24T01:44:59.285Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "CombatState.h",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\CombatState.h",
+              "RelativeDocumentMoniker": "CombatState.h",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\CombatState.h",
+              "RelativeToolTip": "CombatState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-24T01:04:01.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VictoryState.cpp",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.cpp",
+              "RelativeDocumentMoniker": "VictoryState.cpp",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.cpp",
+              "RelativeToolTip": "VictoryState.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-24T01:35:13.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameOverState.cpp",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\GameOverState.cpp",
+              "RelativeDocumentMoniker": "GameOverState.cpp",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\GameOverState.cpp",
+              "RelativeToolTip": "GameOverState.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-24T01:35:11.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CombatState.cpp",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\CombatState.cpp",
+              "RelativeDocumentMoniker": "CombatState.cpp",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\CombatState.cpp",
+              "RelativeToolTip": "CombatState.cpp",
+              "ViewState": "AgIAADsAAAAAAAAAAAApwE0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-24T01:03:56.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StartState.cpp",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.cpp",
+              "RelativeDocumentMoniker": "StartState.cpp",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.cpp",
+              "RelativeToolTip": "StartState.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-23T23:40:53.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StartState.h",
+              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.h",
+              "RelativeDocumentMoniker": "StartState.h",
+              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.h",
+              "RelativeToolTip": "StartState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-23T23:40:25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "main.cpp",
               "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
               "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\main.cpp",
               "RelativeToolTip": "main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-22T02:28:01.407Z",
               "EditorCaption": ""
@@ -99,87 +210,48 @@
               "RelativeDocumentMoniker": "Game.h",
               "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Game.h",
               "RelativeToolTip": "Game.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-01-23T13:42:40.577Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 11,
               "Title": "Game.cpp",
               "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Game.cpp",
               "RelativeDocumentMoniker": "Game.cpp",
               "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\Game.cpp",
               "RelativeToolTip": "Game.cpp",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-23T13:58:41.063Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "GameOverState.h",
-              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\GameOverState.h",
-              "RelativeDocumentMoniker": "GameOverState.h",
-              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\GameOverState.h",
-              "RelativeToolTip": "GameOverState.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-23T16:39:47.818Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "BaseState.h",
               "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\BaseState.h",
               "RelativeDocumentMoniker": "BaseState.h",
               "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\BaseState.h",
               "RelativeToolTip": "BaseState.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-01-22T16:37:31.736Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "BaseState.cpp",
               "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\BaseState.cpp",
               "RelativeDocumentMoniker": "BaseState.cpp",
               "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\BaseState.cpp",
               "RelativeToolTip": "BaseState.cpp",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBoAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-22T16:44:39.797Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "VictoryState.h",
-              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.h",
-              "RelativeDocumentMoniker": "VictoryState.h",
-              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\VictoryState.h",
-              "RelativeToolTip": "VictoryState.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-23T13:27:54.673Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "StartState.h",
-              "DocumentMoniker": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.h",
-              "RelativeDocumentMoniker": "StartState.h",
-              "ToolTip": "E:\\GitHub Clone Repository\\assessment-element-5-gameplay-system\\assessment element 5 gameplay system\\StartState.h",
-              "RelativeToolTip": "StartState.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-23T16:58:54.408Z",
               "EditorCaption": ""
             }
           ]

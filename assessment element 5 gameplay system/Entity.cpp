@@ -16,7 +16,7 @@ bool Entity::IsDead()
 {
 	if (m_health <= 0)
 	{
-		std::cout << m_health << " Is Dead!";
+		std::cout << GetType() << " Is Dead!";
 		return true;
 	}
 

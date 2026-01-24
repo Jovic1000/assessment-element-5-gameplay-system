@@ -10,6 +10,7 @@ void Player::Attack(Entity target)
 
 void Player::AdjustHealth(int damage)
 {
+
 	if (GetHealth() <= GetMaxHealth())
 	{
 		if ((m_health + damage) < m_maxHealth)
@@ -25,6 +26,11 @@ void Player::AdjustHealth(int damage)
 		else
 		{
 			std::cout << "Out Of Range!" << std::endl;
+		}
+
+		if (damage == 999)
+		{
+			m_health = 100;
 		}
 			
 	}

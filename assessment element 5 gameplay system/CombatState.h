@@ -12,7 +12,7 @@ public:
 	void Render() override;
 
 
-	CombatState(Entity* player);
+	CombatState(Entity* player, Game* game);
 	~CombatState();
 
 protected:
